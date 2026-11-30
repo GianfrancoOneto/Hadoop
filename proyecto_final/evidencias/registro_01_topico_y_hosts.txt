@@ -1,0 +1,21 @@
+$ sudo docker exec spark-master ls /proyecto
+config.env
+data
+docs
+evidencias
+productor
+requirements.txt
+resultados_ejemplo
+scripts
+spark
+$ ./scripts/configurar_hosts.sh
+Kafka se anuncia como: 5dfa9253296c:9092
+Anfitrión:    172.27.1.16     5dfa9253296c
+spark-master: 172.27.1.16 5dfa9253296c
+$ ./scripts/crear_topico.sh
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Created topic clima_oneto_gianfranco.
+Topic: clima_oneto_gianfranco   TopicId: 02_oN0wvQQy8fwgOj0oAvQ PartitionCount: 3   ReplicationFactor: 1    Configs: min.insync.replicas=1,segment.bytes=104857600
+        Topic: clima_oneto_gianfranco   Partition: 0    Leader: 101     Replicas: 101       Isr: 101        Elr:    LastKnownElr:
+        Topic: clima_oneto_gianfranco   Partition: 1    Leader: 101     Replicas: 101       Isr: 101        Elr:    LastKnownElr:
+        Topic: clima_oneto_gianfranco   Partition: 2    Leader: 101     Replicas: 101       Isr: 101        Elr:    LastKnownElr:

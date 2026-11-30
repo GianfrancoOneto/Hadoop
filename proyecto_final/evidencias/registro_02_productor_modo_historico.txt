@@ -1,0 +1,614 @@
+  sys.exit(main())
+
+Consulta 1/1 - 2026-11-30 16:42:59
+  Publicado: Arica|2026-11-29T00:00               temp= 24.0 | particion=1 offset=0
+  Publicado: Arica|2026-11-29T01:00               temp= 24.1 | particion=1 offset=1
+  Publicado: Arica|2026-11-29T02:00               temp= 24.2 | particion=1 offset=2
+  Publicado: Arica|2026-11-29T03:00               temp= 24.0 | particion=1 offset=3
+  Publicado: Arica|2026-11-29T04:00               temp= 23.9 | particion=1 offset=4
+  Publicado: Arica|2026-11-29T05:00               temp= 23.9 | particion=1 offset=5
+  Publicado: Arica|2026-11-29T06:00               temp= 23.9 | particion=1 offset=6
+  Publicado: Arica|2026-11-29T07:00               temp= 24.2 | particion=1 offset=7
+  Publicado: Arica|2026-11-29T08:00               temp= 24.4 | particion=1 offset=8
+  Publicado: Arica|2026-11-29T09:00               temp= 25.2 | particion=1 offset=9
+  Publicado: Arica|2026-11-29T10:00               temp= 26.1 | particion=1 offset=10
+  Publicado: Arica|2026-11-29T11:00               temp= 26.7 | particion=1 offset=11
+  Publicado: Arica|2026-11-29T12:00               temp= 26.8 | particion=1 offset=12
+  Publicado: Arica|2026-11-29T13:00               temp= 27.5 | particion=1 offset=13
+  Publicado: Arica|2026-11-29T14:00               temp= 28.1 | particion=1 offset=14
+  Publicado: Arica|2026-11-29T15:00               temp= 28.5 | particion=1 offset=15
+  Publicado: Arica|2026-11-29T16:00               temp= 28.2 | particion=1 offset=16
+  Publicado: Arica|2026-11-29T17:00               temp= 28.0 | particion=1 offset=17
+  Publicado: Arica|2026-11-29T18:00               temp= 27.2 | particion=1 offset=18
+  Publicado: Arica|2026-11-29T19:00               temp= 26.0 | particion=1 offset=19
+  Publicado: Arica|2026-11-29T20:00               temp= 25.1 | particion=1 offset=20
+  Publicado: Arica|2026-11-29T21:00               temp= 24.5 | particion=1 offset=21
+  Publicado: Arica|2026-11-29T22:00               temp= 24.4 | particion=1 offset=22
+  Publicado: Arica|2026-11-29T23:00               temp= 24.7 | particion=1 offset=23
+  Publicado: Arica|2026-11-30T00:00               temp= 24.9 | particion=1 offset=24
+  Publicado: Arica|2026-11-30T01:00               temp= 24.7 | particion=1 offset=25
+  Publicado: Arica|2026-11-30T02:00               temp= 24.4 | particion=1 offset=26
+  Publicado: Arica|2026-11-30T03:00               temp= 23.9 | particion=1 offset=27
+  Publicado: Arica|2026-11-30T04:00               temp= 24.0 | particion=1 offset=28
+  Publicado: Arica|2026-11-30T05:00               temp= 24.1 | particion=1 offset=29
+  Publicado: Arica|2026-11-30T06:00               temp= 24.3 | particion=1 offset=30
+  Publicado: Arica|2026-11-30T07:00               temp= 24.3 | particion=1 offset=31
+  Publicado: Arica|2026-11-30T08:00               temp= 24.5 | particion=1 offset=32
+  Publicado: Arica|2026-11-30T09:00               temp= 25.2 | particion=1 offset=33
+  Publicado: Arica|2026-11-30T10:00               temp= 26.3 | particion=1 offset=34
+  Publicado: Arica|2026-11-30T11:00               temp= 27.4 | particion=1 offset=35
+  Publicado: Arica|2026-11-30T12:00               temp= 27.5 | particion=1 offset=36
+  Publicado: Arica|2026-11-30T13:00               temp= 27.5 | particion=1 offset=37
+  Publicado: Iquique|2026-11-29T00:00             temp= 22.9 | particion=1 offset=38
+  Publicado: Iquique|2026-11-29T01:00             temp= 22.9 | particion=1 offset=39
+  Publicado: Iquique|2026-11-29T02:00             temp= 22.5 | particion=1 offset=40
+  Publicado: Iquique|2026-11-29T03:00             temp= 22.5 | particion=1 offset=41
+  Publicado: Iquique|2026-11-29T04:00             temp= 22.1 | particion=1 offset=42
+  Publicado: Iquique|2026-11-29T05:00             temp= 21.5 | particion=1 offset=43
+  Publicado: Iquique|2026-11-29T06:00             temp= 21.2 | particion=1 offset=44
+  Publicado: Iquique|2026-11-29T07:00             temp= 21.0 | particion=1 offset=45
+  Publicado: Iquique|2026-11-29T08:00             temp= 22.8 | particion=1 offset=46
+  Publicado: Iquique|2026-11-29T09:00             temp= 24.4 | particion=1 offset=47
+  Publicado: Iquique|2026-11-29T10:00             temp= 25.8 | particion=1 offset=48
+  Publicado: Iquique|2026-11-29T11:00             temp= 26.5 | particion=1 offset=49
+  Publicado: Iquique|2026-11-29T12:00             temp= 27.1 | particion=1 offset=50
+  Publicado: Iquique|2026-11-29T13:00             temp= 27.6 | particion=1 offset=51
+  Publicado: Iquique|2026-11-29T14:00             temp= 27.6 | particion=1 offset=52
+  Publicado: Iquique|2026-11-29T15:00             temp= 27.5 | particion=1 offset=53
+  Publicado: Iquique|2026-11-29T16:00             temp= 27.3 | particion=1 offset=54
+  Publicado: Iquique|2026-11-29T17:00             temp= 26.5 | particion=1 offset=55
+  Publicado: Iquique|2026-11-29T18:00             temp= 25.6 | particion=1 offset=56
+  Publicado: Iquique|2026-11-29T19:00             temp= 24.6 | particion=1 offset=57
+  Publicado: Iquique|2026-11-29T20:00             temp= 23.7 | particion=1 offset=58
+  Publicado: Iquique|2026-11-29T21:00             temp= 23.9 | particion=1 offset=59
+  Publicado: Iquique|2026-11-29T22:00             temp= 23.8 | particion=1 offset=60
+  Publicado: Iquique|2026-11-29T23:00             temp= 24.1 | particion=1 offset=61
+  Publicado: Iquique|2026-11-30T00:00             temp= 23.9 | particion=1 offset=62
+  Publicado: Iquique|2026-11-30T01:00             temp= 23.5 | particion=1 offset=63
+  Publicado: Iquique|2026-11-30T02:00             temp= 23.1 | particion=1 offset=64
+  Publicado: Iquique|2026-11-30T03:00             temp= 23.0 | particion=1 offset=65
+  Publicado: Iquique|2026-11-30T04:00             temp= 22.7 | particion=1 offset=66
+  Publicado: Iquique|2026-11-30T05:00             temp= 22.5 | particion=1 offset=67
+  Publicado: Iquique|2026-11-30T06:00             temp= 21.9 | particion=1 offset=68
+  Publicado: Iquique|2026-11-30T07:00             temp= 21.5 | particion=1 offset=69
+  Publicado: Iquique|2026-11-30T08:00             temp= 22.7 | particion=1 offset=70
+  Publicado: Iquique|2026-11-30T09:00             temp= 24.1 | particion=1 offset=71
+  Publicado: Iquique|2026-11-30T10:00             temp= 25.4 | particion=1 offset=72
+  Publicado: Iquique|2026-11-30T11:00             temp= 26.5 | particion=1 offset=73
+  Publicado: Iquique|2026-11-30T12:00             temp= 26.8 | particion=1 offset=74
+  Publicado: Iquique|2026-11-30T13:00             temp= 27.2 | particion=1 offset=75
+  Publicado: Antofagasta|2026-11-29T00:00         temp= 20.7 | particion=1 offset=76
+  Publicado: Antofagasta|2026-11-29T01:00         temp= 20.3 | particion=1 offset=77
+  Publicado: Antofagasta|2026-11-29T02:00         temp= 20.0 | particion=1 offset=78
+  Publicado: Antofagasta|2026-11-29T03:00         temp= 20.4 | particion=1 offset=79
+  Publicado: Antofagasta|2026-11-29T04:00         temp= 20.4 | particion=1 offset=80
+  Publicado: Antofagasta|2026-11-29T05:00         temp= 20.2 | particion=1 offset=81
+  Publicado: Antofagasta|2026-11-29T06:00         temp= 20.0 | particion=1 offset=82
+  Publicado: Antofagasta|2026-11-29T07:00         temp= 19.9 | particion=1 offset=83
+  Publicado: Antofagasta|2026-11-29T08:00         temp= 20.0 | particion=1 offset=84
+  Publicado: Antofagasta|2026-11-29T09:00         temp= 21.9 | particion=1 offset=85
+  Publicado: Antofagasta|2026-11-29T10:00         temp= 22.7 | particion=1 offset=86
+  Publicado: Antofagasta|2026-11-29T11:00         temp= 23.9 | particion=1 offset=87
+  Publicado: Antofagasta|2026-11-29T12:00         temp= 24.1 | particion=1 offset=88
+  Publicado: Antofagasta|2026-11-29T13:00         temp= 24.1 | particion=1 offset=89
+  Publicado: Antofagasta|2026-11-29T14:00         temp= 25.1 | particion=1 offset=90
+  Publicado: Antofagasta|2026-11-29T15:00         temp= 25.1 | particion=1 offset=91
+  Publicado: Antofagasta|2026-11-29T16:00         temp= 24.8 | particion=1 offset=92
+  Publicado: Antofagasta|2026-11-29T17:00         temp= 24.3 | particion=1 offset=93
+  Publicado: Antofagasta|2026-11-29T18:00         temp= 23.0 | particion=1 offset=94
+  Publicado: Antofagasta|2026-11-29T19:00         temp= 22.5 | particion=1 offset=95
+  Publicado: Antofagasta|2026-11-29T20:00         temp= 21.9 | particion=1 offset=96
+  Publicado: Antofagasta|2026-11-29T21:00         temp= 22.0 | particion=1 offset=97
+  Publicado: Antofagasta|2026-11-29T22:00         temp= 21.4 | particion=1 offset=98
+  Publicado: Antofagasta|2026-11-29T23:00         temp= 20.9 | particion=1 offset=99
+  Publicado: Antofagasta|2026-11-30T00:00         temp= 20.7 | particion=1 offset=100
+  Publicado: Antofagasta|2026-11-30T01:00         temp= 20.8 | particion=1 offset=101
+  Publicado: Antofagasta|2026-11-30T02:00         temp= 20.7 | particion=1 offset=102
+  Publicado: Antofagasta|2026-11-30T03:00         temp= 20.8 | particion=1 offset=103
+  Publicado: Antofagasta|2026-11-30T04:00         temp= 20.7 | particion=1 offset=104
+  Publicado: Antofagasta|2026-11-30T05:00         temp= 20.7 | particion=1 offset=105
+  Publicado: Antofagasta|2026-11-30T06:00         temp= 20.7 | particion=1 offset=106
+  Publicado: Antofagasta|2026-11-30T07:00         temp= 20.6 | particion=1 offset=107
+  Publicado: Antofagasta|2026-11-30T08:00         temp= 21.3 | particion=1 offset=108
+  Publicado: Antofagasta|2026-11-30T09:00         temp= 22.4 | particion=1 offset=109
+  Publicado: Antofagasta|2026-11-30T10:00         temp= 24.3 | particion=1 offset=110
+  Publicado: Antofagasta|2026-11-30T11:00         temp= 24.1 | particion=1 offset=111
+  Publicado: Antofagasta|2026-11-30T12:00         temp= 23.9 | particion=1 offset=112
+  Publicado: Antofagasta|2026-11-30T13:00         temp= 24.0 | particion=1 offset=113
+  Publicado: Calama|2026-11-29T00:00              temp= 16.5 | particion=0 offset=0
+  Publicado: Calama|2026-11-29T01:00              temp= 15.4 | particion=0 offset=1
+  Publicado: Calama|2026-11-29T02:00              temp= 14.8 | particion=0 offset=2
+  Publicado: Calama|2026-11-29T03:00              temp= 14.2 | particion=0 offset=3
+  Publicado: Calama|2026-11-29T04:00              temp= 13.2 | particion=0 offset=4
+  Publicado: Calama|2026-11-29T05:00              temp= 12.2 | particion=0 offset=5
+  Publicado: Calama|2026-11-29T06:00              temp= 11.6 | particion=0 offset=6
+  Publicado: Calama|2026-11-29T07:00              temp= 11.1 | particion=0 offset=7
+  Publicado: Calama|2026-11-29T08:00              temp= 13.2 | particion=0 offset=8
+  Publicado: Calama|2026-11-29T09:00              temp= 16.9 | particion=0 offset=9
+  Publicado: Calama|2026-11-29T10:00              temp= 20.1 | particion=0 offset=10
+  Publicado: Calama|2026-11-29T11:00              temp= 23.0 | particion=0 offset=11
+  Publicado: Calama|2026-11-29T12:00              temp= 25.5 | particion=0 offset=12
+  Publicado: Calama|2026-11-29T13:00              temp= 26.0 | particion=0 offset=13
+  Publicado: Calama|2026-11-29T14:00              temp= 26.4 | particion=0 offset=14
+  Publicado: Calama|2026-11-29T15:00              temp= 27.1 | particion=0 offset=15
+  Publicado: Calama|2026-11-29T16:00              temp= 27.3 | particion=0 offset=16
+  Publicado: Calama|2026-11-29T17:00              temp= 26.7 | particion=0 offset=17
+  Publicado: Calama|2026-11-29T18:00              temp= 26.1 | particion=0 offset=18
+  Publicado: Calama|2026-11-29T19:00              temp= 25.0 | particion=0 offset=19
+  Publicado: Calama|2026-11-29T20:00              temp= 23.4 | particion=0 offset=20
+  Publicado: Calama|2026-11-29T21:00              temp= 21.8 | particion=0 offset=21
+  Publicado: Calama|2026-11-29T22:00              temp= 20.1 | particion=0 offset=22
+  Publicado: Calama|2026-11-29T23:00              temp= 18.7 | particion=0 offset=23
+  Publicado: Calama|2026-11-30T00:00              temp= 17.4 | particion=0 offset=24
+  Publicado: Calama|2026-11-30T01:00              temp= 15.8 | particion=0 offset=25
+  Publicado: Calama|2026-11-30T02:00              temp= 14.8 | particion=0 offset=26
+  Publicado: Calama|2026-11-30T03:00              temp= 14.6 | particion=0 offset=27
+  Publicado: Calama|2026-11-30T04:00              temp= 13.5 | particion=0 offset=28
+  Publicado: Calama|2026-11-30T05:00              temp= 12.9 | particion=0 offset=29
+  Publicado: Calama|2026-11-30T06:00              temp= 12.3 | particion=0 offset=30
+  Publicado: Calama|2026-11-30T07:00              temp= 11.8 | particion=0 offset=31
+  Publicado: Calama|2026-11-30T08:00              temp= 13.9 | particion=0 offset=32
+  Publicado: Calama|2026-11-30T09:00              temp= 17.7 | particion=0 offset=33
+  Publicado: Calama|2026-11-30T10:00              temp= 21.2 | particion=0 offset=34
+  Publicado: Calama|2026-11-30T11:00              temp= 24.1 | particion=0 offset=35
+  Publicado: Calama|2026-11-30T12:00              temp= 24.9 | particion=0 offset=36
+  Publicado: Calama|2026-11-30T13:00              temp= 25.5 | particion=0 offset=37
+  Publicado: Copiapó|2026-11-29T00:00             temp= 18.4 | particion=0 offset=38
+  Publicado: Copiapó|2026-11-29T01:00             temp= 17.2 | particion=0 offset=39
+  Publicado: Copiapó|2026-11-29T02:00             temp= 16.6 | particion=0 offset=40
+  Publicado: Copiapó|2026-11-29T03:00             temp= 16.5 | particion=0 offset=41
+  Publicado: Copiapó|2026-11-29T04:00             temp= 16.0 | particion=0 offset=42
+  Publicado: Copiapó|2026-11-29T05:00             temp= 15.8 | particion=0 offset=43
+  Publicado: Copiapó|2026-11-29T06:00             temp= 15.8 | particion=0 offset=44
+  Publicado: Copiapó|2026-11-29T07:00             temp= 16.0 | particion=0 offset=45
+  Publicado: Copiapó|2026-11-29T08:00             temp= 16.1 | particion=0 offset=46
+  Publicado: Copiapó|2026-11-29T09:00             temp= 16.2 | particion=0 offset=47
+  Publicado: Copiapó|2026-11-29T10:00             temp= 17.5 | particion=0 offset=48
+  Publicado: Copiapó|2026-11-29T11:00             temp= 20.7 | particion=0 offset=49
+  Publicado: Copiapó|2026-11-29T12:00             temp= 23.6 | particion=0 offset=50
+  Publicado: Copiapó|2026-11-29T13:00             temp= 26.7 | particion=0 offset=51
+  Publicado: Copiapó|2026-11-29T14:00             temp= 28.8 | particion=0 offset=52
+  Publicado: Copiapó|2026-11-29T15:00             temp= 30.6 | particion=0 offset=53
+  Publicado: Copiapó|2026-11-29T16:00             temp= 30.8 | particion=0 offset=54
+  Publicado: Copiapó|2026-11-29T17:00             temp= 29.7 | particion=0 offset=55
+  Publicado: Copiapó|2026-11-29T18:00             temp= 28.1 | particion=0 offset=56
+  Publicado: Copiapó|2026-11-29T19:00             temp= 26.0 | particion=0 offset=57
+  Publicado: Copiapó|2026-11-29T20:00             temp= 23.2 | particion=0 offset=58
+  Publicado: Copiapó|2026-11-29T21:00             temp= 22.3 | particion=0 offset=59
+  Publicado: Copiapó|2026-11-29T22:00             temp= 20.2 | particion=0 offset=60
+  Publicado: Copiapó|2026-11-29T23:00             temp= 18.4 | particion=0 offset=61
+  Publicado: Copiapó|2026-11-30T00:00             temp= 17.5 | particion=0 offset=62
+  Publicado: Copiapó|2026-11-30T01:00             temp= 16.7 | particion=0 offset=63
+  Publicado: Copiapó|2026-11-30T02:00             temp= 15.8 | particion=0 offset=64
+  Publicado: Copiapó|2026-11-30T03:00             temp= 15.7 | particion=0 offset=65
+  Publicado: Copiapó|2026-11-30T04:00             temp= 15.7 | particion=0 offset=66
+  Publicado: Copiapó|2026-11-30T05:00             temp= 15.4 | particion=0 offset=67
+  Publicado: Copiapó|2026-11-30T06:00             temp= 15.1 | particion=0 offset=68
+  Publicado: Copiapó|2026-11-30T07:00             temp= 15.0 | particion=0 offset=69
+  Publicado: Copiapó|2026-11-30T08:00             temp= 15.7 | particion=0 offset=70
+  Publicado: Copiapó|2026-11-30T09:00             temp= 17.1 | particion=0 offset=71
+  Publicado: Copiapó|2026-11-30T10:00             temp= 19.4 | particion=0 offset=72
+  Publicado: Copiapó|2026-11-30T11:00             temp= 21.8 | particion=0 offset=73
+  Publicado: Copiapó|2026-11-30T12:00             temp= 24.6 | particion=0 offset=74
+  Publicado: Copiapó|2026-11-30T13:00             temp= 27.0 | particion=0 offset=75
+  Publicado: La Serena|2026-11-29T00:00           temp= 17.8 | particion=2 offset=0
+  Publicado: La Serena|2026-11-29T01:00           temp= 17.6 | particion=2 offset=1
+  Publicado: La Serena|2026-11-29T02:00           temp= 17.5 | particion=2 offset=2
+  Publicado: La Serena|2026-11-29T03:00           temp= 17.6 | particion=2 offset=3
+  Publicado: La Serena|2026-11-29T04:00           temp= 17.5 | particion=2 offset=4
+  Publicado: La Serena|2026-11-29T05:00           temp= 17.4 | particion=2 offset=5
+  Publicado: La Serena|2026-11-29T06:00           temp= 17.4 | particion=2 offset=6
+  Publicado: La Serena|2026-11-29T07:00           temp= 17.2 | particion=2 offset=7
+  Publicado: La Serena|2026-11-29T08:00           temp= 17.5 | particion=2 offset=8
+  Publicado: La Serena|2026-11-29T09:00           temp= 17.8 | particion=2 offset=9
+  Publicado: La Serena|2026-11-29T10:00           temp= 18.8 | particion=2 offset=10
+  Publicado: La Serena|2026-11-29T11:00           temp= 20.0 | particion=2 offset=11
+  Publicado: La Serena|2026-11-29T12:00           temp= 21.2 | particion=2 offset=12
+  Publicado: La Serena|2026-11-29T13:00           temp= 23.1 | particion=2 offset=13
+  Publicado: La Serena|2026-11-29T14:00           temp= 22.8 | particion=2 offset=14
+  Publicado: La Serena|2026-11-29T15:00           temp= 22.8 | particion=2 offset=15
+  Publicado: La Serena|2026-11-29T16:00           temp= 22.7 | particion=2 offset=16
+  Publicado: La Serena|2026-11-29T17:00           temp= 22.2 | particion=2 offset=17
+  Publicado: La Serena|2026-11-29T18:00           temp= 21.7 | particion=2 offset=18
+  Publicado: La Serena|2026-11-29T19:00           temp= 21.0 | particion=2 offset=19
+  Publicado: La Serena|2026-11-29T20:00           temp= 20.0 | particion=2 offset=20
+  Publicado: La Serena|2026-11-29T21:00           temp= 19.6 | particion=2 offset=21
+  Publicado: La Serena|2026-11-29T22:00           temp= 18.8 | particion=2 offset=22
+  Publicado: La Serena|2026-11-29T23:00           temp= 18.1 | particion=2 offset=23
+  Publicado: La Serena|2026-11-30T00:00           temp= 17.6 | particion=2 offset=24
+  Publicado: La Serena|2026-11-30T01:00           temp= 17.4 | particion=2 offset=25
+  Publicado: La Serena|2026-11-30T02:00           temp= 17.0 | particion=2 offset=26
+  Publicado: La Serena|2026-11-30T03:00           temp= 16.6 | particion=2 offset=27
+  Publicado: La Serena|2026-11-30T04:00           temp= 16.3 | particion=2 offset=28
+  Publicado: La Serena|2026-11-30T05:00           temp= 16.1 | particion=2 offset=29
+  Publicado: La Serena|2026-11-30T06:00           temp= 16.5 | particion=2 offset=30
+  Publicado: La Serena|2026-11-30T07:00           temp= 17.3 | particion=2 offset=31
+  Publicado: La Serena|2026-11-30T08:00           temp= 18.0 | particion=2 offset=32
+  Publicado: La Serena|2026-11-30T09:00           temp= 18.9 | particion=2 offset=33
+  Publicado: La Serena|2026-11-30T10:00           temp= 19.8 | particion=2 offset=34
+  Publicado: La Serena|2026-11-30T11:00           temp= 20.7 | particion=2 offset=35
+  Publicado: La Serena|2026-11-30T12:00           temp= 22.0 | particion=2 offset=36
+  Publicado: La Serena|2026-11-30T13:00           temp= 23.5 | particion=2 offset=37
+  Publicado: Valparaíso|2026-11-29T00:00          temp= 17.4 | particion=2 offset=38
+  Publicado: Valparaíso|2026-11-29T01:00          temp= 17.4 | particion=2 offset=39
+  Publicado: Valparaíso|2026-11-29T02:00          temp= 17.3 | particion=2 offset=40
+  Publicado: Valparaíso|2026-11-29T03:00          temp= 17.1 | particion=2 offset=41
+  Publicado: Valparaíso|2026-11-29T04:00          temp= 17.1 | particion=2 offset=42
+  Publicado: Valparaíso|2026-11-29T05:00          temp= 17.2 | particion=2 offset=43
+  Publicado: Valparaíso|2026-11-29T06:00          temp= 17.2 | particion=2 offset=44
+  Publicado: Valparaíso|2026-11-29T07:00          temp= 17.2 | particion=2 offset=45
+  Publicado: Valparaíso|2026-11-29T08:00          temp= 17.7 | particion=2 offset=46
+  Publicado: Valparaíso|2026-11-29T09:00          temp= 17.8 | particion=2 offset=47
+  Publicado: Valparaíso|2026-11-29T10:00          temp= 18.5 | particion=2 offset=48
+  Publicado: Valparaíso|2026-11-29T11:00          temp= 19.0 | particion=2 offset=49
+  Publicado: Valparaíso|2026-11-29T12:00          temp= 19.2 | particion=2 offset=50
+  Publicado: Valparaíso|2026-11-29T13:00          temp= 20.0 | particion=2 offset=51
+  Publicado: Valparaíso|2026-11-29T14:00          temp= 20.5 | particion=2 offset=52
+  Publicado: Valparaíso|2026-11-29T15:00          temp= 20.9 | particion=2 offset=53
+  Publicado: Valparaíso|2026-11-29T16:00          temp= 20.6 | particion=2 offset=54
+  Publicado: Valparaíso|2026-11-29T17:00          temp= 20.5 | particion=2 offset=55
+  Publicado: Valparaíso|2026-11-29T18:00          temp= 20.0 | particion=2 offset=56
+  Publicado: Valparaíso|2026-11-29T19:00          temp= 19.5 | particion=2 offset=57
+  Publicado: Valparaíso|2026-11-29T20:00          temp= 18.5 | particion=2 offset=58
+  Publicado: Valparaíso|2026-11-29T21:00          temp= 17.8 | particion=2 offset=59
+  Publicado: Valparaíso|2026-11-29T22:00          temp= 17.6 | particion=2 offset=60
+  Publicado: Valparaíso|2026-11-29T23:00          temp= 17.1 | particion=2 offset=61
+  Publicado: Valparaíso|2026-11-30T00:00          temp= 16.8 | particion=2 offset=62
+  Publicado: Valparaíso|2026-11-30T01:00          temp= 16.8 | particion=2 offset=63
+  Publicado: Valparaíso|2026-11-30T02:00          temp= 16.8 | particion=2 offset=64
+  Publicado: Valparaíso|2026-11-30T03:00          temp= 16.2 | particion=2 offset=65
+  Publicado: Valparaíso|2026-11-30T04:00          temp= 16.4 | particion=2 offset=66
+  Publicado: Valparaíso|2026-11-30T05:00          temp= 16.1 | particion=2 offset=67
+  Publicado: Valparaíso|2026-11-30T06:00          temp= 16.0 | particion=2 offset=68
+  Publicado: Valparaíso|2026-11-30T07:00          temp= 16.1 | particion=2 offset=69
+  Publicado: Valparaíso|2026-11-30T08:00          temp= 17.4 | particion=2 offset=70
+  Publicado: Valparaíso|2026-11-30T09:00          temp= 18.9 | particion=2 offset=71
+  Publicado: Valparaíso|2026-11-30T10:00          temp= 20.0 | particion=2 offset=72
+  Publicado: Valparaíso|2026-11-30T11:00          temp= 20.3 | particion=2 offset=73
+  Publicado: Valparaíso|2026-11-30T12:00          temp= 20.9 | particion=2 offset=74
+  Publicado: Valparaíso|2026-11-30T13:00          temp= 21.2 | particion=2 offset=75
+  Publicado: Santiago|2026-11-29T00:00            temp= 16.8 | particion=1 offset=114
+  Publicado: Santiago|2026-11-29T01:00            temp= 16.7 | particion=1 offset=115
+  Publicado: Santiago|2026-11-29T02:00            temp= 16.3 | particion=1 offset=116
+  Publicado: Santiago|2026-11-29T03:00            temp= 16.4 | particion=1 offset=117
+  Publicado: Santiago|2026-11-29T04:00            temp= 16.5 | particion=1 offset=118
+  Publicado: Santiago|2026-11-29T05:00            temp= 16.4 | particion=1 offset=119
+  Publicado: Santiago|2026-11-29T06:00            temp= 16.4 | particion=1 offset=120
+  Publicado: Santiago|2026-11-29T07:00            temp= 16.4 | particion=1 offset=121
+  Publicado: Santiago|2026-11-29T08:00            temp= 16.9 | particion=1 offset=122
+  Publicado: Santiago|2026-11-29T09:00            temp= 16.9 | particion=1 offset=123
+  Publicado: Santiago|2026-11-29T10:00            temp= 17.7 | particion=1 offset=124
+  Publicado: Santiago|2026-11-29T11:00            temp= 19.6 | particion=1 offset=125
+  Publicado: Santiago|2026-11-29T12:00            temp= 22.7 | particion=1 offset=126
+  Publicado: Santiago|2026-11-29T13:00            temp= 25.1 | particion=1 offset=127
+  Publicado: Santiago|2026-11-29T14:00            temp= 27.2 | particion=1 offset=128
+  Publicado: Santiago|2026-11-29T15:00            temp= 28.2 | particion=1 offset=129
+  Publicado: Santiago|2026-11-29T16:00            temp= 27.2 | particion=1 offset=130
+  Publicado: Santiago|2026-11-29T17:00            temp= 27.1 | particion=1 offset=131
+  Publicado: Santiago|2026-11-29T18:00            temp= 25.5 | particion=1 offset=132
+  Publicado: Santiago|2026-11-29T19:00            temp= 23.8 | particion=1 offset=133
+  Publicado: Santiago|2026-11-29T20:00            temp= 22.3 | particion=1 offset=134
+  Publicado: Santiago|2026-11-29T21:00            temp= 21.3 | particion=1 offset=135
+  Publicado: Santiago|2026-11-29T22:00            temp= 20.1 | particion=1 offset=136
+  Publicado: Santiago|2026-11-29T23:00            temp= 19.2 | particion=1 offset=137
+  Publicado: Santiago|2026-11-30T00:00            temp= 18.7 | particion=1 offset=138
+  Publicado: Santiago|2026-11-30T01:00            temp= 18.2 | particion=1 offset=139
+  Publicado: Santiago|2026-11-30T02:00            temp= 17.9 | particion=1 offset=140
+  Publicado: Santiago|2026-11-30T03:00            temp= 17.0 | particion=1 offset=141
+  Publicado: Santiago|2026-11-30T04:00            temp= 16.9 | particion=1 offset=142
+  Publicado: Santiago|2026-11-30T05:00            temp= 16.7 | particion=1 offset=143
+  Publicado: Santiago|2026-11-30T06:00            temp= 16.7 | particion=1 offset=144
+  Publicado: Santiago|2026-11-30T07:00            temp= 16.6 | particion=1 offset=145
+  Publicado: Santiago|2026-11-30T08:00            temp= 17.5 | particion=1 offset=146
+  Publicado: Santiago|2026-11-30T09:00            temp= 19.5 | particion=1 offset=147
+  Publicado: Santiago|2026-11-30T10:00            temp= 21.8 | particion=1 offset=148
+  Publicado: Santiago|2026-11-30T11:00            temp= 23.6 | particion=1 offset=149
+  Publicado: Santiago|2026-11-30T12:00            temp= 25.9 | particion=1 offset=150
+  Publicado: Santiago|2026-11-30T13:00            temp= 27.9 | particion=1 offset=151
+  Publicado: Rancagua|2026-11-29T00:00            temp= 15.9 | particion=1 offset=152
+  Publicado: Rancagua|2026-11-29T01:00            temp= 15.4 | particion=1 offset=153
+  Publicado: Rancagua|2026-11-29T02:00            temp= 15.3 | particion=1 offset=154
+  Publicado: Rancagua|2026-11-29T03:00            temp= 15.2 | particion=1 offset=155
+  Publicado: Rancagua|2026-11-29T04:00            temp= 15.2 | particion=1 offset=156
+  Publicado: Rancagua|2026-11-29T05:00            temp= 15.2 | particion=1 offset=157
+  Publicado: Rancagua|2026-11-29T06:00            temp= 15.1 | particion=1 offset=158
+  Publicado: Rancagua|2026-11-29T07:00            temp= 15.2 | particion=1 offset=159
+  Publicado: Rancagua|2026-11-29T08:00            temp= 15.3 | particion=1 offset=160
+  Publicado: Rancagua|2026-11-29T09:00            temp= 15.7 | particion=1 offset=161
+  Publicado: Rancagua|2026-11-29T10:00            temp= 16.2 | particion=1 offset=162
+  Publicado: Rancagua|2026-11-29T11:00            temp= 17.3 | particion=1 offset=163
+  Publicado: Rancagua|2026-11-29T12:00            temp= 19.7 | particion=1 offset=164
+  Publicado: Rancagua|2026-11-29T13:00            temp= 21.6 | particion=1 offset=165
+  Publicado: Rancagua|2026-11-29T14:00            temp= 23.6 | particion=1 offset=166
+  Publicado: Rancagua|2026-11-29T15:00            temp= 24.6 | particion=1 offset=167
+  Publicado: Rancagua|2026-11-29T16:00            temp= 24.8 | particion=1 offset=168
+  Publicado: Rancagua|2026-11-29T17:00            temp= 24.5 | particion=1 offset=169
+  Publicado: Rancagua|2026-11-29T18:00            temp= 23.9 | particion=1 offset=170
+  Publicado: Rancagua|2026-11-29T19:00            temp= 22.8 | particion=1 offset=171
+  Publicado: Rancagua|2026-11-29T20:00            temp= 21.4 | particion=1 offset=172
+  Publicado: Rancagua|2026-11-29T21:00            temp= 20.0 | particion=1 offset=173
+  Publicado: Rancagua|2026-11-29T22:00            temp= 19.2 | particion=1 offset=174
+  Publicado: Rancagua|2026-11-29T23:00            temp= 18.8 | particion=1 offset=175
+  Publicado: Rancagua|2026-11-30T00:00            temp= 18.1 | particion=1 offset=176
+  Publicado: Rancagua|2026-11-30T01:00            temp= 17.4 | particion=1 offset=177
+  Publicado: Rancagua|2026-11-30T02:00            temp= 17.0 | particion=1 offset=178
+  Publicado: Rancagua|2026-11-30T03:00            temp= 15.9 | particion=1 offset=179
+  Publicado: Rancagua|2026-11-30T04:00            temp= 15.8 | particion=1 offset=180
+  Publicado: Rancagua|2026-11-30T05:00            temp= 15.6 | particion=1 offset=181
+  Publicado: Rancagua|2026-11-30T06:00            temp= 15.7 | particion=1 offset=182
+  Publicado: Rancagua|2026-11-30T07:00            temp= 16.0 | particion=1 offset=183
+  Publicado: Rancagua|2026-11-30T08:00            temp= 16.9 | particion=1 offset=184
+  Publicado: Rancagua|2026-11-30T09:00            temp= 17.6 | particion=1 offset=185
+  Publicado: Rancagua|2026-11-30T10:00            temp= 19.6 | particion=1 offset=186
+  Publicado: Rancagua|2026-11-30T11:00            temp= 22.1 | particion=1 offset=187
+  Publicado: Rancagua|2026-11-30T12:00            temp= 24.2 | particion=1 offset=188
+  Publicado: Rancagua|2026-11-30T13:00            temp= 25.3 | particion=1 offset=189
+  Publicado: Talca|2026-11-29T00:00               temp= 18.1 | particion=2 offset=76
+  Publicado: Talca|2026-11-29T01:00               temp= 17.4 | particion=2 offset=77
+  Publicado: Talca|2026-11-29T02:00               temp= 16.8 | particion=2 offset=78
+  Publicado: Talca|2026-11-29T03:00               temp= 16.1 | particion=2 offset=79
+  Publicado: Talca|2026-11-29T04:00               temp= 15.9 | particion=2 offset=80
+  Publicado: Talca|2026-11-29T05:00               temp= 16.4 | particion=2 offset=81
+  Publicado: Talca|2026-11-29T06:00               temp= 16.7 | particion=2 offset=82
+  Publicado: Talca|2026-11-29T07:00               temp= 16.9 | particion=2 offset=83
+  Publicado: Talca|2026-11-29T08:00               temp= 17.2 | particion=2 offset=84
+  Publicado: Talca|2026-11-29T09:00               temp= 18.1 | particion=2 offset=85
+  Publicado: Talca|2026-11-29T10:00               temp= 19.2 | particion=2 offset=86
+  Publicado: Talca|2026-11-29T11:00               temp= 20.2 | particion=2 offset=87
+  Publicado: Talca|2026-11-29T12:00               temp= 21.8 | particion=2 offset=88
+  Publicado: Talca|2026-11-29T13:00               temp= 24.4 | particion=2 offset=89
+  Publicado: Talca|2026-11-29T14:00               temp= 26.2 | particion=2 offset=90
+  Publicado: Talca|2026-11-29T15:00               temp= 27.0 | particion=2 offset=91
+  Publicado: Talca|2026-11-29T16:00               temp= 27.7 | particion=2 offset=92
+  Publicado: Talca|2026-11-29T17:00               temp= 28.2 | particion=2 offset=93
+  Publicado: Talca|2026-11-29T18:00               temp= 28.3 | particion=2 offset=94
+  Publicado: Talca|2026-11-29T19:00               temp= 28.2 | particion=2 offset=95
+  Publicado: Talca|2026-11-29T20:00               temp= 25.9 | particion=2 offset=96
+  Publicado: Talca|2026-11-29T21:00               temp= 22.4 | particion=2 offset=97
+  Publicado: Talca|2026-11-29T22:00               temp= 20.7 | particion=2 offset=98
+  Publicado: Talca|2026-11-29T23:00               temp= 20.1 | particion=2 offset=99
+  Publicado: Talca|2026-11-30T00:00               temp= 19.6 | particion=2 offset=100
+  Publicado: Talca|2026-11-30T01:00               temp= 19.2 | particion=2 offset=101
+  Publicado: Talca|2026-11-30T02:00               temp= 19.2 | particion=2 offset=102
+  Publicado: Talca|2026-11-30T03:00               temp= 18.9 | particion=2 offset=103
+  Publicado: Talca|2026-11-30T04:00               temp= 18.5 | particion=2 offset=104
+  Publicado: Talca|2026-11-30T05:00               temp= 17.8 | particion=2 offset=105
+  Publicado: Talca|2026-11-30T06:00               temp= 16.8 | particion=2 offset=106
+  Publicado: Talca|2026-11-30T07:00               temp= 16.5 | particion=2 offset=107
+  Publicado: Talca|2026-11-30T08:00               temp= 17.2 | particion=2 offset=108
+  Publicado: Talca|2026-11-30T09:00               temp= 18.4 | particion=2 offset=109
+  Publicado: Talca|2026-11-30T10:00               temp= 19.7 | particion=2 offset=110
+  Publicado: Talca|2026-11-30T11:00               temp= 21.7 | particion=2 offset=111
+  Publicado: Talca|2026-11-30T12:00               temp= 23.3 | particion=2 offset=112
+  Publicado: Talca|2026-11-30T13:00               temp= 24.8 | particion=2 offset=113
+  Publicado: Concepción|2026-11-29T00:00          temp= 14.9 | particion=2 offset=114
+  Publicado: Concepción|2026-11-29T01:00          temp= 14.6 | particion=2 offset=115
+  Publicado: Concepción|2026-11-29T02:00          temp= 14.1 | particion=2 offset=116
+  Publicado: Concepción|2026-11-29T03:00          temp= 13.7 | particion=2 offset=117
+  Publicado: Concepción|2026-11-29T04:00          temp= 13.7 | particion=2 offset=118
+  Publicado: Concepción|2026-11-29T05:00          temp= 13.8 | particion=2 offset=119
+  Publicado: Concepción|2026-11-29T06:00          temp= 13.9 | particion=2 offset=120
+  Publicado: Concepción|2026-11-29T07:00          temp= 14.3 | particion=2 offset=121
+  Publicado: Concepción|2026-11-29T08:00          temp= 15.3 | particion=2 offset=122
+  Publicado: Concepción|2026-11-29T09:00          temp= 16.8 | particion=2 offset=123
+  Publicado: Concepción|2026-11-29T10:00          temp= 18.5 | particion=2 offset=124
+  Publicado: Concepción|2026-11-29T11:00          temp= 19.8 | particion=2 offset=125
+  Publicado: Concepción|2026-11-29T12:00          temp= 20.6 | particion=2 offset=126
+  Publicado: Concepción|2026-11-29T13:00          temp= 21.1 | particion=2 offset=127
+  Publicado: Concepción|2026-11-29T14:00          temp= 21.1 | particion=2 offset=128
+  Publicado: Concepción|2026-11-29T15:00          temp= 21.3 | particion=2 offset=129
+  Publicado: Concepción|2026-11-29T16:00          temp= 21.8 | particion=2 offset=130
+  Publicado: Concepción|2026-11-29T17:00          temp= 22.4 | particion=2 offset=131
+  Publicado: Concepción|2026-11-29T18:00          temp= 21.9 | particion=2 offset=132
+  Publicado: Concepción|2026-11-29T19:00          temp= 21.3 | particion=2 offset=133
+  Publicado: Concepción|2026-11-29T20:00          temp= 19.7 | particion=2 offset=134
+  Publicado: Concepción|2026-11-29T21:00          temp= 17.5 | particion=2 offset=135
+  Publicado: Concepción|2026-11-29T22:00          temp= 16.1 | particion=2 offset=136
+  Publicado: Concepción|2026-11-29T23:00          temp= 16.0 | particion=2 offset=137
+  Publicado: Concepción|2026-11-30T00:00          temp= 16.7 | particion=2 offset=138
+  Publicado: Concepción|2026-11-30T01:00          temp= 16.2 | particion=2 offset=139
+  Publicado: Concepción|2026-11-30T02:00          temp= 15.8 | particion=2 offset=140
+  Publicado: Concepción|2026-11-30T03:00          temp= 15.6 | particion=2 offset=141
+  Publicado: Concepción|2026-11-30T04:00          temp= 14.9 | particion=2 offset=142
+  Publicado: Concepción|2026-11-30T05:00          temp= 14.3 | particion=2 offset=143
+  Publicado: Concepción|2026-11-30T06:00          temp= 13.8 | particion=2 offset=144
+  Publicado: Concepción|2026-11-30T07:00          temp= 14.2 | particion=2 offset=145
+  Publicado: Concepción|2026-11-30T08:00          temp= 15.9 | particion=2 offset=146
+  Publicado: Concepción|2026-11-30T09:00          temp= 17.7 | particion=2 offset=147
+  Publicado: Concepción|2026-11-30T10:00          temp= 19.7 | particion=2 offset=148
+  Publicado: Concepción|2026-11-30T11:00          temp= 21.2 | particion=2 offset=149
+  Publicado: Concepción|2026-11-30T12:00          temp= 22.2 | particion=2 offset=150
+  Publicado: Concepción|2026-11-30T13:00          temp= 23.3 | particion=2 offset=151
+  Publicado: Temuco|2026-11-29T00:00              temp= 13.2 | particion=2 offset=152
+  Publicado: Temuco|2026-11-29T01:00              temp= 12.6 | particion=2 offset=153
+  Publicado: Temuco|2026-11-29T02:00              temp= 12.2 | particion=2 offset=154
+  Publicado: Temuco|2026-11-29T03:00              temp= 11.6 | particion=2 offset=155
+  Publicado: Temuco|2026-11-29T04:00              temp= 11.3 | particion=2 offset=156
+  Publicado: Temuco|2026-11-29T05:00              temp= 11.1 | particion=2 offset=157
+  Publicado: Temuco|2026-11-29T06:00              temp= 10.5 | particion=2 offset=158
+  Publicado: Temuco|2026-11-29T07:00              temp= 10.5 | particion=2 offset=159
+  Publicado: Temuco|2026-11-29T08:00              temp= 11.6 | particion=2 offset=160
+  Publicado: Temuco|2026-11-29T09:00              temp= 12.9 | particion=2 offset=161
+  Publicado: Temuco|2026-11-29T10:00              temp= 15.0 | particion=2 offset=162
+  Publicado: Temuco|2026-11-29T11:00              temp= 17.5 | particion=2 offset=163
+  Publicado: Temuco|2026-11-29T12:00              temp= 19.7 | particion=2 offset=164
+  Publicado: Temuco|2026-11-29T13:00              temp= 21.6 | particion=2 offset=165
+  Publicado: Temuco|2026-11-29T14:00              temp= 22.7 | particion=2 offset=166
+  Publicado: Temuco|2026-11-29T15:00              temp= 23.8 | particion=2 offset=167
+  Publicado: Temuco|2026-11-29T16:00              temp= 23.5 | particion=2 offset=168
+  Publicado: Temuco|2026-11-29T17:00              temp= 22.1 | particion=2 offset=169
+  Publicado: Temuco|2026-11-29T18:00              temp= 20.7 | particion=2 offset=170
+  Publicado: Temuco|2026-11-29T19:00              temp= 19.0 | particion=2 offset=171
+  Publicado: Temuco|2026-11-29T20:00              temp= 17.6 | particion=2 offset=172
+  Publicado: Temuco|2026-11-29T21:00              temp= 16.2 | particion=2 offset=173
+  Publicado: Temuco|2026-11-29T22:00              temp= 15.2 | particion=2 offset=174
+  Publicado: Temuco|2026-11-29T23:00              temp= 14.0 | particion=2 offset=175
+  Publicado: Temuco|2026-11-30T00:00              temp= 13.2 | particion=2 offset=176
+  Publicado: Temuco|2026-11-30T01:00              temp= 13.0 | particion=2 offset=177
+  Publicado: Temuco|2026-11-30T02:00              temp= 12.8 | particion=2 offset=178
+  Publicado: Temuco|2026-11-30T03:00              temp= 11.9 | particion=2 offset=179
+  Publicado: Temuco|2026-11-30T04:00              temp= 11.3 | particion=2 offset=180
+  Publicado: Temuco|2026-11-30T05:00              temp= 10.9 | particion=2 offset=181
+  Publicado: Temuco|2026-11-30T06:00              temp= 10.7 | particion=2 offset=182
+  Publicado: Temuco|2026-11-30T07:00              temp= 10.8 | particion=2 offset=183
+  Publicado: Temuco|2026-11-30T08:00              temp= 12.4 | particion=2 offset=184
+  Publicado: Temuco|2026-11-30T09:00              temp= 13.9 | particion=2 offset=185
+  Publicado: Temuco|2026-11-30T10:00              temp= 15.5 | particion=2 offset=186
+  Publicado: Temuco|2026-11-30T11:00              temp= 17.4 | particion=2 offset=187
+  Publicado: Temuco|2026-11-30T12:00              temp= 19.4 | particion=2 offset=188
+  Publicado: Temuco|2026-11-30T13:00              temp= 21.2 | particion=2 offset=189
+  Publicado: Valdivia|2026-11-29T00:00            temp= 15.8 | particion=1 offset=190
+  Publicado: Valdivia|2026-11-29T01:00            temp= 15.0 | particion=1 offset=191
+  Publicado: Valdivia|2026-11-29T02:00            temp= 14.2 | particion=1 offset=192
+  Publicado: Valdivia|2026-11-29T03:00            temp= 13.5 | particion=1 offset=193
+  Publicado: Valdivia|2026-11-29T04:00            temp= 12.9 | particion=1 offset=194
+  Publicado: Valdivia|2026-11-29T05:00            temp= 12.5 | particion=1 offset=195
+  Publicado: Valdivia|2026-11-29T06:00            temp= 12.0 | particion=1 offset=196
+  Publicado: Valdivia|2026-11-29T07:00            temp= 12.4 | particion=1 offset=197
+  Publicado: Valdivia|2026-11-29T08:00            temp= 13.6 | particion=1 offset=198
+  Publicado: Valdivia|2026-11-29T09:00            temp= 15.5 | particion=1 offset=199
+  Publicado: Valdivia|2026-11-29T10:00            temp= 16.9 | particion=1 offset=200
+  Publicado: Valdivia|2026-11-29T11:00            temp= 18.6 | particion=1 offset=201
+  Publicado: Valdivia|2026-11-29T12:00            temp= 20.5 | particion=1 offset=202
+  Publicado: Valdivia|2026-11-29T13:00            temp= 22.2 | particion=1 offset=203
+  Publicado: Valdivia|2026-11-29T14:00            temp= 23.1 | particion=1 offset=204
+  Publicado: Valdivia|2026-11-29T15:00            temp= 23.8 | particion=1 offset=205
+  Publicado: Valdivia|2026-11-29T16:00            temp= 23.5 | particion=1 offset=206
+  Publicado: Valdivia|2026-11-29T17:00            temp= 23.7 | particion=1 offset=207
+  Publicado: Valdivia|2026-11-29T18:00            temp= 23.6 | particion=1 offset=208
+  Publicado: Valdivia|2026-11-29T19:00            temp= 22.6 | particion=1 offset=209
+  Publicado: Valdivia|2026-11-29T20:00            temp= 20.6 | particion=1 offset=210
+  Publicado: Valdivia|2026-11-29T21:00            temp= 18.5 | particion=1 offset=211
+  Publicado: Valdivia|2026-11-29T22:00            temp= 17.1 | particion=1 offset=212
+  Publicado: Valdivia|2026-11-29T23:00            temp= 16.3 | particion=1 offset=213
+  Publicado: Valdivia|2026-11-30T00:00            temp= 15.6 | particion=1 offset=214
+  Publicado: Valdivia|2026-11-30T01:00            temp= 15.0 | particion=1 offset=215
+  Publicado: Valdivia|2026-11-30T02:00            temp= 14.4 | particion=1 offset=216
+  Publicado: Valdivia|2026-11-30T03:00            temp= 13.7 | particion=1 offset=217
+  Publicado: Valdivia|2026-11-30T04:00            temp= 13.2 | particion=1 offset=218
+  Publicado: Valdivia|2026-11-30T05:00            temp= 12.7 | particion=1 offset=219
+  Publicado: Valdivia|2026-11-30T06:00            temp= 12.2 | particion=1 offset=220
+  Publicado: Valdivia|2026-11-30T07:00            temp= 12.1 | particion=1 offset=221
+  Publicado: Valdivia|2026-11-30T08:00            temp= 13.0 | particion=1 offset=222
+  Publicado: Valdivia|2026-11-30T09:00            temp= 14.4 | particion=1 offset=223
+  Publicado: Valdivia|2026-11-30T10:00            temp= 16.2 | particion=1 offset=224
+  Publicado: Valdivia|2026-11-30T11:00            temp= 18.1 | particion=1 offset=225
+  Publicado: Valdivia|2026-11-30T12:00            temp= 20.4 | particion=1 offset=226
+  Publicado: Valdivia|2026-11-30T13:00            temp= 22.5 | particion=1 offset=227
+  Publicado: Puerto Montt|2026-11-29T00:00        temp= 13.4 | particion=2 offset=190
+  Publicado: Puerto Montt|2026-11-29T01:00        temp= 13.5 | particion=2 offset=191
+  Publicado: Puerto Montt|2026-11-29T02:00        temp= 13.2 | particion=2 offset=192
+  Publicado: Puerto Montt|2026-11-29T03:00        temp= 12.8 | particion=2 offset=193
+  Publicado: Puerto Montt|2026-11-29T04:00        temp= 12.8 | particion=2 offset=194
+  Publicado: Puerto Montt|2026-11-29T05:00        temp= 12.4 | particion=2 offset=195
+  Publicado: Puerto Montt|2026-11-29T06:00        temp= 12.1 | particion=2 offset=196
+  Publicado: Puerto Montt|2026-11-29T07:00        temp= 12.6 | particion=2 offset=197
+  Publicado: Puerto Montt|2026-11-29T08:00        temp= 13.9 | particion=2 offset=198
+  Publicado: Puerto Montt|2026-11-29T09:00        temp= 15.1 | particion=2 offset=199
+  Publicado: Puerto Montt|2026-11-29T10:00        temp= 15.7 | particion=2 offset=200
+  Publicado: Puerto Montt|2026-11-29T11:00        temp= 16.3 | particion=2 offset=201
+  Publicado: Puerto Montt|2026-11-29T12:00        temp= 16.8 | particion=2 offset=202
+  Publicado: Puerto Montt|2026-11-29T13:00        temp= 17.3 | particion=2 offset=203
+  Publicado: Puerto Montt|2026-11-29T14:00        temp= 17.5 | particion=2 offset=204
+  Publicado: Puerto Montt|2026-11-29T15:00        temp= 18.7 | particion=2 offset=205
+  Publicado: Puerto Montt|2026-11-29T16:00        temp= 18.5 | particion=2 offset=206
+  Publicado: Puerto Montt|2026-11-29T17:00        temp= 18.2 | particion=2 offset=207
+  Publicado: Puerto Montt|2026-11-29T18:00        temp= 17.6 | particion=2 offset=208
+  Publicado: Puerto Montt|2026-11-29T19:00        temp= 17.0 | particion=2 offset=209
+  Publicado: Puerto Montt|2026-11-29T20:00        temp= 16.2 | particion=2 offset=210
+  Publicado: Puerto Montt|2026-11-29T21:00        temp= 15.0 | particion=2 offset=211
+  Publicado: Puerto Montt|2026-11-29T22:00        temp= 14.2 | particion=2 offset=212
+  Publicado: Puerto Montt|2026-11-29T23:00        temp= 13.9 | particion=2 offset=213
+  Publicado: Puerto Montt|2026-11-30T00:00        temp= 13.7 | particion=2 offset=214
+  Publicado: Puerto Montt|2026-11-30T01:00        temp= 13.3 | particion=2 offset=215
+  Publicado: Puerto Montt|2026-11-30T02:00        temp= 12.9 | particion=2 offset=216
+  Publicado: Puerto Montt|2026-11-30T03:00        temp= 12.4 | particion=2 offset=217
+  Publicado: Puerto Montt|2026-11-30T04:00        temp= 12.3 | particion=2 offset=218
+  Publicado: Puerto Montt|2026-11-30T05:00        temp= 12.4 | particion=2 offset=219
+  Publicado: Puerto Montt|2026-11-30T06:00        temp= 12.4 | particion=2 offset=220
+  Publicado: Puerto Montt|2026-11-30T07:00        temp= 12.6 | particion=2 offset=221
+  Publicado: Puerto Montt|2026-11-30T08:00        temp= 12.9 | particion=2 offset=222
+  Publicado: Puerto Montt|2026-11-30T09:00        temp= 13.3 | particion=2 offset=223
+  Publicado: Puerto Montt|2026-11-30T10:00        temp= 13.8 | particion=2 offset=224
+  Publicado: Puerto Montt|2026-11-30T11:00        temp= 14.5 | particion=2 offset=225
+  Publicado: Puerto Montt|2026-11-30T12:00        temp= 15.1 | particion=2 offset=226
+  Publicado: Puerto Montt|2026-11-30T13:00        temp= 15.7 | particion=2 offset=227
+  Publicado: Coyhaique|2026-11-29T00:00           temp= 11.6 | particion=0 offset=76
+  Publicado: Coyhaique|2026-11-29T01:00           temp= 11.2 | particion=0 offset=77
+  Publicado: Coyhaique|2026-11-29T02:00           temp= 11.2 | particion=0 offset=78
+  Publicado: Coyhaique|2026-11-29T03:00           temp= 11.4 | particion=0 offset=79
+  Publicado: Coyhaique|2026-11-29T04:00           temp= 11.9 | particion=0 offset=80
+  Publicado: Coyhaique|2026-11-29T05:00           temp= 12.2 | particion=0 offset=81
+  Publicado: Coyhaique|2026-11-29T06:00           temp= 12.2 | particion=0 offset=82
+  Publicado: Coyhaique|2026-11-29T07:00           temp= 12.6 | particion=0 offset=83
+  Publicado: Coyhaique|2026-11-29T08:00           temp= 13.3 | particion=0 offset=84
+  Publicado: Coyhaique|2026-11-29T09:00           temp= 14.1 | particion=0 offset=85
+  Publicado: Coyhaique|2026-11-29T10:00           temp= 14.5 | particion=0 offset=86
+  Publicado: Coyhaique|2026-11-29T11:00           temp= 15.3 | particion=0 offset=87
+  Publicado: Coyhaique|2026-11-29T12:00           temp= 17.6 | particion=0 offset=88
+  Publicado: Coyhaique|2026-11-29T13:00           temp= 18.0 | particion=0 offset=89
+  Publicado: Coyhaique|2026-11-29T14:00           temp= 18.8 | particion=0 offset=90
+  Publicado: Coyhaique|2026-11-29T15:00           temp= 19.5 | particion=0 offset=91
+  Publicado: Coyhaique|2026-11-29T16:00           temp= 19.1 | particion=0 offset=92
+  Publicado: Coyhaique|2026-11-29T17:00           temp= 19.0 | particion=0 offset=93
+  Publicado: Coyhaique|2026-11-29T18:00           temp= 18.6 | particion=0 offset=94
+  Publicado: Coyhaique|2026-11-29T19:00           temp= 17.6 | particion=0 offset=95
+  Publicado: Coyhaique|2026-11-29T20:00           temp= 16.3 | particion=0 offset=96
+  Publicado: Coyhaique|2026-11-29T21:00           temp= 13.9 | particion=0 offset=97
+  Publicado: Coyhaique|2026-11-29T22:00           temp= 12.4 | particion=0 offset=98
+  Publicado: Coyhaique|2026-11-29T23:00           temp= 11.8 | particion=0 offset=99
+  Publicado: Coyhaique|2026-11-30T00:00           temp= 11.3 | particion=0 offset=100
+  Publicado: Coyhaique|2026-11-30T01:00           temp= 11.1 | particion=0 offset=101
+  Publicado: Coyhaique|2026-11-30T02:00           temp=  9.8 | particion=0 offset=102
+  Publicado: Coyhaique|2026-11-30T03:00           temp=  9.5 | particion=0 offset=103
+  Publicado: Coyhaique|2026-11-30T04:00           temp=  8.7 | particion=0 offset=104
+  Publicado: Coyhaique|2026-11-30T05:00           temp=  8.3 | particion=0 offset=105
+  Publicado: Coyhaique|2026-11-30T06:00           temp=  8.1 | particion=0 offset=106
+  Publicado: Coyhaique|2026-11-30T07:00           temp=  9.5 | particion=0 offset=107
+  Publicado: Coyhaique|2026-11-30T08:00           temp= 10.6 | particion=0 offset=108
+  Publicado: Coyhaique|2026-11-30T09:00           temp= 12.2 | particion=0 offset=109
+  Publicado: Coyhaique|2026-11-30T10:00           temp= 14.0 | particion=0 offset=110
+  Publicado: Coyhaique|2026-11-30T11:00           temp= 15.5 | particion=0 offset=111
+  Publicado: Coyhaique|2026-11-30T12:00           temp= 17.1 | particion=0 offset=112
+  Publicado: Coyhaique|2026-11-30T13:00           temp= 18.4 | particion=0 offset=113
+  Publicado: Punta Arenas|2026-11-29T00:00        temp=  9.7 | particion=1 offset=228
+  Publicado: Punta Arenas|2026-11-29T01:00        temp=  9.2 | particion=1 offset=229
+  Publicado: Punta Arenas|2026-11-29T02:00        temp=  8.8 | particion=1 offset=230
+  Publicado: Punta Arenas|2026-11-29T03:00        temp=  8.9 | particion=1 offset=231
+  Publicado: Punta Arenas|2026-11-29T04:00        temp=  8.8 | particion=1 offset=232
+  Publicado: Punta Arenas|2026-11-29T05:00        temp=  8.6 | particion=1 offset=233
+  Publicado: Punta Arenas|2026-11-29T06:00        temp=  8.8 | particion=1 offset=234
+  Publicado: Punta Arenas|2026-11-29T07:00        temp=  9.5 | particion=1 offset=235
+  Publicado: Punta Arenas|2026-11-29T08:00        temp= 10.5 | particion=1 offset=236
+  Publicado: Punta Arenas|2026-11-29T09:00        temp= 11.9 | particion=1 offset=237
+  Publicado: Punta Arenas|2026-11-29T10:00        temp= 12.0 | particion=1 offset=238
+  Publicado: Punta Arenas|2026-11-29T11:00        temp= 12.8 | particion=1 offset=239
+  Publicado: Punta Arenas|2026-11-29T12:00        temp= 13.5 | particion=1 offset=240
+  Publicado: Punta Arenas|2026-11-29T13:00        temp= 13.6 | particion=1 offset=241
+  Publicado: Punta Arenas|2026-11-29T14:00        temp= 13.6 | particion=1 offset=242
+  Publicado: Punta Arenas|2026-11-29T15:00        temp= 14.3 | particion=1 offset=243
+  Publicado: Punta Arenas|2026-11-29T16:00        temp= 13.9 | particion=1 offset=244
+  Publicado: Punta Arenas|2026-11-29T17:00        temp= 13.8 | particion=1 offset=245
+  Publicado: Punta Arenas|2026-11-29T18:00        temp= 13.0 | particion=1 offset=246
+  Publicado: Punta Arenas|2026-11-29T19:00        temp= 12.2 | particion=1 offset=247
+  Publicado: Punta Arenas|2026-11-29T20:00        temp= 11.1 | particion=1 offset=248
+  Publicado: Punta Arenas|2026-11-29T21:00        temp=  9.8 | particion=1 offset=249
+  Publicado: Punta Arenas|2026-11-29T22:00        temp=  9.1 | particion=1 offset=250
+  Publicado: Punta Arenas|2026-11-29T23:00        temp=  8.8 | particion=1 offset=251
+  Publicado: Punta Arenas|2026-11-30T00:00        temp=  8.8 | particion=1 offset=252
+  Publicado: Punta Arenas|2026-11-30T01:00        temp=  8.5 | particion=1 offset=253
+  Publicado: Punta Arenas|2026-11-30T02:00        temp=  8.3 | particion=1 offset=254
+  Publicado: Punta Arenas|2026-11-30T03:00        temp=  8.3 | particion=1 offset=255
+  Publicado: Punta Arenas|2026-11-30T04:00        temp=  8.2 | particion=1 offset=256
+  Publicado: Punta Arenas|2026-11-30T05:00        temp=  8.0 | particion=1 offset=257
+  Publicado: Punta Arenas|2026-11-30T06:00        temp=  7.9 | particion=1 offset=258
+  Publicado: Punta Arenas|2026-11-30T07:00        temp=  8.5 | particion=1 offset=259
+  Publicado: Punta Arenas|2026-11-30T08:00        temp=  9.3 | particion=1 offset=260
+  Publicado: Punta Arenas|2026-11-30T09:00        temp= 10.2 | particion=1 offset=261
+  Publicado: Punta Arenas|2026-11-30T10:00        temp= 11.3 | particion=1 offset=262
+  Publicado: Punta Arenas|2026-11-30T11:00        temp= 11.6 | particion=1 offset=263
+  Publicado: Punta Arenas|2026-11-30T12:00        temp= 12.5 | particion=1 offset=264
+  Publicado: Punta Arenas|2026-11-30T13:00        temp= 12.6 | particion=1 offset=265
+  Lecturas publicadas: 608 | descartadas: 0
+
+Total publicado en clima_oneto_gianfranco: 608
