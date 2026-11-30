@@ -1,0 +1,8 @@
+data/raw/
+data/checkpoints/
+data/resultados/
+data/exportados/
+credenciales.json
+*.pem
+.venv/
+__pycache__/
